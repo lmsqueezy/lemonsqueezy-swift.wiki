@@ -111,57 +111,57 @@
 
 # Global Functions
 
-  - [getCheckout(\_:​)](./getCheckout\(__\)):
+  - [getCheckout(\_:​queryItems:​)](./getCheckout\(__queryItems_\)):
     Get a single checkout by ID.
   - [createCheckout(body:​)](./createCheckout\(body_\)):
     Create a checkout.
-  - [getCheckouts(pageNumber:​pageSize:​)](./getCheckouts\(pageNumber_pageSize_\)):
+  - [getCheckouts(pageNumber:​pageSize:​queryItems:​)](./getCheckouts\(pageNumber_pageSize_queryItems_\)):
     Returns a list of checkouts.
-  - [getDiscount(\_:​)](./getDiscount\(__\)):
+  - [getDiscount(\_:​queryItems:​)](./getDiscount\(__queryItems_\)):
     Get a single discount by ID.
-  - [getDiscounts(pageNumber:​pageSize:​)](./getDiscounts\(pageNumber_pageSize_\)):
+  - [getDiscounts(pageNumber:​pageSize:​queryItems:​)](./getDiscounts\(pageNumber_pageSize_queryItems_\)):
     Returns a list of discounts.
-  - [getFile(\_:​)](./getFile\(__\)):
+  - [getFile(\_:​queryItems:​)](./getFile\(__queryItems_\)):
     Get a single file by ID.
-  - [getFiles(pageNumber:​pageSize:​)](./getFiles\(pageNumber_pageSize_\)):
+  - [getFiles(pageNumber:​pageSize:​queryItems:​)](./getFiles\(pageNumber_pageSize_queryItems_\)):
     Returns a list of files.
   - [activateLicense(licenseKey:​instanceName:​)](./activateLicense\(licenseKey_instanceName_\))
   - [validateLicense(licenseKey:​instanceId:​)](./validateLicense\(licenseKey_instanceId_\))
   - [deactivateLicense(licenseKey:​instanceId:​)](./deactivateLicense\(licenseKey_instanceId_\))
-  - [getLicenseKey(\_:​)](./getLicenseKey\(__\)):
+  - [getLicenseKey(\_:​queryItems:​)](./getLicenseKey\(__queryItems_\)):
     Get a single license key by ID.
-  - [getLicenseKeys(pageNumber:​pageSize:​)](./getLicenseKeys\(pageNumber_pageSize_\)):
+  - [getLicenseKeys(pageNumber:​pageSize:​queryItems:​)](./getLicenseKeys\(pageNumber_pageSize_queryItems_\)):
     Returns a list of license keys.
-  - [getLicenseKeyInstance(\_:​)](./getLicenseKeyInstance\(__\)):
+  - [getLicenseKeyInstance(\_:​queryItems:​)](./getLicenseKeyInstance\(__queryItems_\)):
     Get a single license key instance by ID.
-  - [getLicenseKeyInstances(pageNumber:​pageSize:​)](./getLicenseKeyInstances\(pageNumber_pageSize_\)):
+  - [getLicenseKeyInstances(pageNumber:​pageSize:​queryItems:​)](./getLicenseKeyInstances\(pageNumber_pageSize_queryItems_\)):
     Returns a list of license key instances.
-  - [getOrder(\_:​)](./getOrder\(__\)):
+  - [getOrder(\_:​queryItems:​)](./getOrder\(__queryItems_\)):
     Get a single order by ID.
-  - [getOrders(pageNumber:​pageSize:​)](./getOrders\(pageNumber_pageSize_\)):
+  - [getOrders(pageNumber:​pageSize:​queryItems:​)](./getOrders\(pageNumber_pageSize_queryItems_\)):
     Returns a list of orders.
-  - [getOrderItem(\_:​)](./getOrderItem\(__\)):
+  - [getOrderItem(\_:​queryItems:​)](./getOrderItem\(__queryItems_\)):
     Get a single order item by ID.
-  - [getOrderItems(pageNumber:​pageSize:​)](./getOrderItems\(pageNumber_pageSize_\)):
+  - [getOrderItems(pageNumber:​pageSize:​queryItems:​)](./getOrderItems\(pageNumber_pageSize_queryItems_\)):
     Returns a list of order items.
-  - [getProduct(\_:​)](./getProduct\(__\)):
+  - [getProduct(\_:​queryItems:​)](./getProduct\(__queryItems_\)):
     Get a single product by ID.
-  - [getProducts(pageNumber:​pageSize:​)](./getProducts\(pageNumber_pageSize_\)):
+  - [getProducts(pageNumber:​pageSize:​queryItems:​)](./getProducts\(pageNumber_pageSize_queryItems_\)):
     Returns a list of products.
-  - [getStores(pageNumber:​pageSize:​)](./getStores\(pageNumber_pageSize_\)):
+  - [getStores(pageNumber:​pageSize:​queryItems:​)](./getStores\(pageNumber_pageSize_queryItems_\)):
     Returns a list of stores.
-  - [getStore(\_:​)](./getStore\(__\)):
+  - [getStore(\_:​queryItems:​)](./getStore\(__queryItems_\)):
     Return a single store.
     Equivalent to `GET /v1/stores/:id`
-  - [getSubscription(\_:​)](./getSubscription\(__\)):
+  - [getSubscription(\_:​queryItems:​)](./getSubscription\(__queryItems_\)):
     Get a single subscription by ID.
   - [updateSubscription(\_:​body:​)](./updateSubscription\(__body_\))
   - [cancelSubscription(\_:​)](./cancelSubscription\(__\))
-  - [getSubscriptions(pageNumber:​pageSize:​)](./getSubscriptions\(pageNumber_pageSize_\)):
+  - [getSubscriptions(pageNumber:​pageSize:​queryItems:​)](./getSubscriptions\(pageNumber_pageSize_queryItems_\)):
     Returns a list of subscriptions.
   - [getMe()](./getMe\(\)):
     Return information about the currently-authenticated user.
-  - [getVariant(\_:​)](./getVariant\(__\)):
+  - [getVariant(\_:​queryItems:​)](./getVariant\(__queryItems_\)):
     Get a single variant by ID.
-  - [getVariants(pageNumber:​pageSize:​)](./getVariants\(pageNumber_pageSize_\)):
+  - [getVariants(pageNumber:​pageSize:​queryItems:​)](./getVariants\(pageNumber_pageSize_queryItems_\)):
     Returns a list of variants.
