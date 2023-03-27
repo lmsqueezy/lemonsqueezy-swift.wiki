@@ -20,6 +20,14 @@ The ID of the store this order belongs to.
 public let storeId: Int
 ```
 
+### `customerId`
+
+The ID of the customer this subscription belongs to.
+
+``` swift
+public let customerId: Int
+```
+
 ### `identifier`
 
 The unique identifier (UUID) for this order.

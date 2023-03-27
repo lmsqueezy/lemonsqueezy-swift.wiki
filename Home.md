@@ -21,11 +21,23 @@
   - [Checkout.CheckoutData.BillingAddress](./Checkout_CheckoutData_BillingAddress)
   - [Checkout.Included](./Checkout_Included):
     Related resources that can be included in the same response by using the `include` query parameter.
+  - [Customer](./Customer)
+  - [Customer.APIResponse](./Customer_APIResponse)
+  - [Customer.Attributes](./Customer_Attributes):
+    An object representing the resources data.
+  - [Customer.Included](./Customer_Included):
+    Related resources that can be included in the same response by using the `include` query parameter.
   - [Discount](./Discount)
   - [Discount.APIResponse](./Discount_APIResponse)
   - [Discount.Attributes](./Discount_Attributes):
     An object representing the resources data.
   - [Discount.Included](./Discount_Included):
+    Related resources that can be included in the same response by using the `include` query parameter.
+  - [DiscountRedemption](./DiscountRedemption)
+  - [DiscountRedemption.APIResponse](./DiscountRedemption_APIResponse)
+  - [DiscountRedemption.Attributes](./DiscountRedemption_Attributes):
+    An object representing the resources data.
+  - [DiscountRedemption.Included](./DiscountRedemption_Included):
     Related resources that can be included in the same response by using the `include` query parameter.
   - [File](./File)
   - [File.APIResponse](./File_APIResponse)
@@ -117,10 +129,18 @@
     Create a checkout.
   - [getCheckouts(pageNumber:​pageSize:​queryItems:​)](./getCheckouts\(pageNumber_pageSize_queryItems_\)):
     Returns a list of checkouts.
+  - [getCustomer(\_:​queryItems:​)](./getCustomer\(__queryItems_\)):
+    Get a single customer by ID.
+  - [getCustomers(pageNumber:​pageSize:​queryItems:​)](./getCustomers\(pageNumber_pageSize_queryItems_\)):
+    Returns a list of customers.
   - [getDiscount(\_:​queryItems:​)](./getDiscount\(__queryItems_\)):
     Get a single discount by ID.
   - [getDiscounts(pageNumber:​pageSize:​queryItems:​)](./getDiscounts\(pageNumber_pageSize_queryItems_\)):
     Returns a list of discounts.
+  - [getDiscountRedemption(\_:​queryItems:​)](./getDiscountRedemption\(__queryItems_\)):
+    Get a single discount redemption by ID.
+  - [getDiscountRedemptions(pageNumber:​pageSize:​queryItems:​)](./getDiscountRedemptions\(pageNumber_pageSize_queryItems_\)):
+    Returns a list of discounts redemptions.
   - [getFile(\_:​queryItems:​)](./getFile\(__queryItems_\)):
     Get a single file by ID.
   - [getFiles(pageNumber:​pageSize:​queryItems:​)](./getFiles\(pageNumber_pageSize_queryItems_\)):

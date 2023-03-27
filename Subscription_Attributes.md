@@ -20,6 +20,14 @@ The ID of the store this subscription belongs to.
 public let storeId: Int
 ```
 
+### `customerId`
+
+The ID of the customer this subscription belongs to.
+
+``` swift
+public let customerId: Int
+```
+
 ### `orderId`
 
 The ID of the order associated with this subscription.
@@ -98,6 +106,22 @@ The formatted status of the subscription.
 
 ``` swift
 public let statusFormatted: String
+```
+
+### `cardBrand`
+
+Lowercase brand of the card used to pay for the latest subscription payment. One of `visa`, `mastercard`, `american_express`, `discover`, `jcb`, `diners_club`. Will be empty for non-card payments.
+
+``` swift
+public let cardBrand: String
+```
+
+### `cardLastFour`
+
+The last 4 digits of the card used to pay for the latest subscription payment. Will be empty for non-card payments.
+
+``` swift
+public let cardLastFour: String
 ```
 
 ### `pause`

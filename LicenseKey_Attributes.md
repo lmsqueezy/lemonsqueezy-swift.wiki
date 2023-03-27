@@ -20,6 +20,14 @@ The ID of the store this license key belongs to.
 public let storeId: Int
 ```
 
+### `customerId`
+
+The ID of the customer this subscription belongs to.
+
+``` swift
+public let customerId: Int
+```
+
 ### `orderId`
 
 The ID of the order associated with this license key.
@@ -58,6 +66,14 @@ The email address of the customer.
 
 ``` swift
 public let userEmail: String
+```
+
+### `key`
+
+The full license key.
+
+``` swift
+public let key: String
 ```
 
 ### `keyShort`
